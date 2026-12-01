@@ -1,0 +1,664 @@
+{
+  "scratchHashBefore": "3a2e99854136b38d3d9fd575c8c4ef691aba04c1dd975be07a3b6d4499885f17",
+  "scratchHashAfter": "3a2e99854136b38d3d9fd575c8c4ef691aba04c1dd975be07a3b6d4499885f17",
+  "fixtureRemoved": true,
+  "residualDirs": [],
+  "cases": {
+    "resultReplay": {
+      "status": "PASS"
+    },
+    "cancel": {
+      "status": "PASS"
+    },
+    "afterCancel": {
+      "status": "PASS"
+    },
+    "existingQueue": {
+      "status": "PASS"
+    },
+    "completedQueue": {
+      "status": "PASS"
+    },
+    "expressionGuard": {
+      "status": "PASS"
+    },
+    "unsupportedProxy": {
+      "status": "PASS"
+    },
+    "finalRecovery": {
+      "status": "PASS"
+    }
+  },
+  "rounds": [
+    {
+      "label": "reliability.round01",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round02",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round03",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round04",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round05",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round06",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round07",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round08",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round09",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "reliability.round10",
+      "status": "PASS",
+      "errors": [],
+      "pixels": {
+        "hashes": [
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114",
+          "982a25337e2df2268c6e4d43c797fdaa053a206e09f7915dc3556a05086a20d1",
+          "17200fe8aacae78ea300163130160ab1089d1401ad4167812e922849eb6ee114"
+        ],
+        "changed": 3072,
+        "peak": 255,
+        "mean": 6.8,
+        "wrongFootprint": 0,
+        "baselineCenter": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "ablatedCenter": [
+          0,
+          0,
+          255,
+          255
+        ]
+      },
+      "progressSequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceAndQueueMatch": true,
+      "queueAfter": [],
+      "tempItemsAfter": [],
+      "newTempDirs": [],
+      "pending": null,
+      "sourcePathResidue": [],
+      "analysis": {
+        "status": "PASS",
+        "ranking": [
+          {
+            "id": 36,
+            "name": "Reliability visible",
+            "mean": 6.8,
+            "percent": 5.3,
+            "ratioText": "5.3%",
+            "peak": 255,
+            "barPercent": 5.33333
+          },
+          {
+            "id": 34,
+            "name": "Reliability occluded",
+            "mean": 0,
+            "percent": 0,
+            "ratioText": "0.0%",
+            "peak": 0,
+            "barPercent": 0
+          }
+        ]
+      }
+    }
+  ]
+}

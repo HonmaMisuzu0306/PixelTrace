@@ -1,0 +1,23 @@
+{
+  "name": "pixeltrace",
+  "version": "0.2.0-beta.1",
+  "private": true,
+  "type": "module",
+  "description": "Debug Your Visuals. A local pixel inspector for After Effects.",
+  "scripts": {
+    "build": "tsc --noEmit && vite build && node scripts/package.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "release": "npm run build && py -3 scripts/build_installer.py"
+  },
+  "dependencies": {
+    "pngjs": "7.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.1"
+  }
+}

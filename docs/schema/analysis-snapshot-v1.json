@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pixeltrace:schema:analysis-snapshot:1",
+  "title": "PixelTrace Analysis Snapshot v1",
+  "type": "object",
+  "required": ["format","schemaVersion","id","savedAt","analyzedAt","productVersion","aeVersion","project","comp","parameters","performance","status","errors","warnings","layers","evidence"],
+  "properties": {
+    "format": {"const":"PixelTrace.AnalysisSnapshot"},
+    "schemaVersion": {"const":1},
+    "id": {"type":"string","pattern":"^[a-f0-9]{32}$"},
+    "savedAt": {"type":"string","format":"date-time"},
+    "analyzedAt": {"type":"string","format":"date-time"},
+    "productVersion": {"type":"string"},
+    "aeVersion": {"type":"string"},
+    "project": {
+      "type":"object","required":["name","key"],
+      "properties":{
+        "name":{"type":"string"},
+        "key":{"oneOf":[{"type":"string","pattern":"^[a-f0-9]{64}$"},{"type":"null"}]}
+      }
+    },
+    "comp": {
+      "type":"object","required":["id","name","time","frameDuration","displayStartTime","width","height","pixelAspect"],
+      "properties":{
+        "id":{"$ref":"#/$defs/positive"},"name":{"type":"string"},"time":{"type":"number"},"displayStartTime":{"type":"number"},
+        "frameDuration":{"type":"number","exclusiveMinimum":0},"width":{"$ref":"#/$defs/positive"},
+        "height":{"$ref":"#/$defs/positive"},"pixelAspect":{"type":"number","exclusiveMinimum":0}
+      }
+    },
+    "parameters": {
+      "type":"object","required":["region","threshold","sortBy"],
+      "properties":{"region":{"oneOf":[{"type":"null"},{"$ref":"#/$defs/region"}]},"threshold":{"$ref":"#/$defs/byte"},"sortBy":{"enum":["mad","coverage"]}}
+    },
+    "performance":{
+      "type":"object","required":["elapsedMs","completedFrames","plannedFrames"],
+      "properties":{"elapsedMs":{"type":"number","minimum":0},"completedFrames":{"$ref":"#/$defs/count"},"plannedFrames":{"$ref":"#/$defs/positive"}}
+    },
+    "status":{"enum":["completed","failed","uncertain","cancelled"]},
+    "errors":{"$ref":"#/$defs/messages"},
+    "warnings":{"$ref":"#/$defs/messages"},
+    "layers":{"type":"array","items":{"$ref":"#/$defs/layer"}},
+    "evidence":{"type":"array","uniqueItems":true,"items":{
+      "type":"object","required":["layerId","kind"],
+      "properties":{"layerId":{"$ref":"#/$defs/positive"},"kind":{"enum":["difference","heatmap"]}}
+    }}
+  },
+  "$defs": {
+    "positive":{"type":"integer","minimum":1},
+    "count":{"type":"integer","minimum":0},
+    "byte":{"type":"integer","minimum":0,"maximum":255},
+    "messages":{"type":"array","items":{"type":"string"}},
+    "region":{
+      "type":"object","required":["x","y","width","height"],
+      "properties":{"x":{"$ref":"#/$defs/count"},"y":{"$ref":"#/$defs/count"},"width":{"$ref":"#/$defs/positive"},"height":{"$ref":"#/$defs/positive"}}
+    },
+    "metrics":{
+      "type":"object","required":["meanAbsoluteDifference","changedPixelRatio","maximumDifference","changedPixels","pixelCount"],
+      "properties":{
+        "meanAbsoluteDifference":{"type":"number","minimum":0,"maximum":255},
+        "changedPixelRatio":{"type":"number","minimum":0,"maximum":1},
+        "maximumDifference":{"$ref":"#/$defs/byte"},"changedPixels":{"$ref":"#/$defs/count"},"pixelCount":{"$ref":"#/$defs/positive"}
+      }
+    },
+    "layer":{
+      "type":"object","required":["id","index","name","kind","candidate","status","reason","metrics","rank"],
+      "properties":{
+        "id":{"$ref":"#/$defs/positive"},"index":{"$ref":"#/$defs/positive"},
+        "name":{"type":"string"},"kind":{"type":"string"},"candidate":{"type":"boolean"},"reason":{"type":"string"},
+        "status":{"enum":["influence","zero","unanalysed","excluded","uncertain","failed","cancelled"]},
+        "metrics":{"oneOf":[{"type":"null"},{"$ref":"#/$defs/metrics"}]},
+        "rank":{"oneOf":[{"type":"null"},{"$ref":"#/$defs/positive"}]}
+      },
+      "if":{"properties":{"status":{"enum":["influence","zero"]}}},
+      "then":{"properties":{"metrics":{"$ref":"#/$defs/metrics"},"rank":{"$ref":"#/$defs/positive"},"candidate":{"const":true}}},
+      "else":{"properties":{"metrics":{"type":"null"},"rank":{"type":"null"}}}
+    }
+  }
+}

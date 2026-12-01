@@ -1,0 +1,61 @@
+.ranking-pane {
+  --chart-inset: 12px;
+  --chart-value: 53px;
+}
+.impact-chart-head { flex: none; border-top: 1px solid var(--line); padding: 8px var(--chart-inset) 3px }
+.impact-chart-title, .impact-detail-title, .hist-heading, .hist-readout {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px; min-width: 0;
+}
+.impact-chart-title strong { color: var(--fg); font-size: 12px }
+.impact-chart-title select { max-width: 50%; height: 25px; padding: 0 3px; color: var(--muted); font-size: 10.5px }
+.impact-scale, .impact-band {
+  display: grid; grid-template-columns: minmax(0,1fr) var(--chart-value); align-items: center; gap: 7px;
+}
+.impact-scale { position: sticky; top: 0; z-index: 1; padding: 4px var(--chart-inset); background: var(--surface); border-bottom: 1px solid var(--line) }
+.impact-ruler, .hist-x, .hist-y { font: 10px/1.4 var(--mono); color: var(--subtle) }
+.impact-ruler { position: relative; display: flex; justify-content: space-between }
+.impact-ruler span:nth-child(2) { position: absolute; left: 50%; transform: translateX(-50%) }
+.ranking-list .rank-row {
+  display: grid; width: 100%; gap: 4px; min-width: 0; padding: 7px var(--chart-inset) 8px;
+  border: 0; border-bottom: 1px solid var(--line); border-radius: 0; text-align: left;
+}
+.ranking-list .rank-row:hover:enabled { background: var(--raised) }
+.ranking-list .rank-row.active:hover:enabled { background: var(--accent-soft) }
+.ranking-list .rank-row:focus-visible { outline-offset: -2px }
+.rank-label { display: flex; align-items: baseline; min-width: 0; gap: 6px }
+.rank-label strong { color: var(--fg); font-size: 12px; line-height: 1.35 }
+.locate-glyph { margin-left: auto; color: var(--subtle); font-size: 12px; line-height: 1 }
+.rank-row.active .locate-glyph { color: var(--accent) }
+.impact-track, .impact-fill { display: block; height: 7px; border-radius: 2px }
+.impact-track { position: relative; overflow: hidden; background: #333935 }
+.impact-track::after { content: ''; position: absolute; inset: 0 auto 0 50%; width: 1px; background: rgba(13,15,22,.4) }
+.impact-fill { background: #be9761 }
+.rank-row.active .impact-fill { background: var(--accent) }
+.impact-value { color: var(--fg); text-align: right; white-space: nowrap; font: 600 12px/1.25 var(--mono); font-variant-numeric: tabular-nums }
+.impact-stats { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 13px; color: var(--subtle); font-size: 10px }
+.impact-stats b { color: var(--muted); font: 11px var(--mono) }
+.impact-detail { flex: none; max-height: 45%; overflow-y: auto }
+.impact-detail-title strong { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--fg) }
+.impact-detail-title .hist-toggle { flex: none; background: transparent; border: 0; color: var(--accent); font-size: 11px; padding: 2px 0 2px 4px }
+.impact-detail-title .hist-toggle:hover { background: transparent; color: #ffe0b6 }
+.impact-detail .peak-histogram { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 6px }
+.hist-heading { color: var(--muted); font-size: 10px }
+.hist-plot { display: grid; grid-template-columns: 32px 1fr; gap: 4px; margin-top: 5px }
+.hist-y { display: flex; flex-direction: column; justify-content: space-between }
+.hist-bins {
+  display: grid; grid-template-columns: repeat(8,minmax(0,1fr)); gap: 2px; height: 44px;
+  background: var(--field); border-block: 1px solid var(--line-strong);
+}
+.hist-bins button {
+  position: relative; min-width: 0; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent;
+}
+.hist-bins button[aria-pressed="true"] { background: var(--accent-soft); box-shadow: inset 0 -1px var(--accent) }
+.hist-bins button:focus-visible { outline-offset: -1px }
+.hist-bins i { position: absolute; bottom: 0; left: 0; right: 0; background: var(--accent); pointer-events: none }
+.hist-x { display: flex; justify-content: space-between; margin-left: 36px }
+.hist-readout { margin-top: 4px; color: var(--muted); font: 10.5px var(--mono) }
+.hist-readout strong { color: var(--fg) }
+@media (max-height: 425px) {
+  .impact-detail { max-height: 30% }
+  .ranking-list .rank-row { gap: 2px; padding-block: 4px }
+}
